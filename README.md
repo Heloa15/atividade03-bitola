@@ -14,6 +14,10 @@ O projeto consiste em um Simulador de Financiamento, desenvolvido com o objetivo
 Ao preencher os dados, o usuário pode clicar no botão "Calcular" para visualizar o resultado do financiamento.
 Há também um botão "Sair", que permite encerrar a aplicação ou retornar à tela anterior.
 
+
+## FIGMA 
+- > Link: https://www.figma.com/proto/z9l5HUoRUhhhe6TQPnrHHg/Bitola-de-Fios?node-id=1-2&p=f&t=RWoQptpfTajnuGcU-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2
+
 # Print das Telas 
 
 ![bitola](./assets/print01.png)
